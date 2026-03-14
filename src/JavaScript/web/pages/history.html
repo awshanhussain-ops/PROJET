@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Historique des parties</title>
+  <link rel="stylesheet" href="../style/history.css">
+</head>
+
+<body>
+
+<a href="/" class="home-btn">← Accueil</a>
+
+<h2>Historique du flux</h2>
+
+<div class="controls">
+
+  <input id="url" value="ws://localhost:3000" size="30">
+
+  <button id="connect">Connect</button>
+  <button id="disconnect">Disconnect</button>
+
+  <button id="clear" class="neutral">Clear</button>
+  <button id="download" class="secondary">Download</button>
+
+</div>
+
+<pre id="log"></pre>
+
+<script src="../scripts/history.js"></script>
+
+</body>
+</html>

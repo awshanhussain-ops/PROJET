@@ -1,0 +1,78 @@
+body{
+    font-family: Georgia, serif;
+    background: url("../assets/carcassonne-bg.jpg") center/cover no-repeat fixed;
+    margin:0;
+    padding:40px;
+    color:#2f2419;
+}
+
+h2{
+    margin-top:0;
+    color:#5a2d1e;
+}
+
+.controls{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:15px;
+}
+
+input{
+    padding:8px;
+    border:2px solid #a78a68;
+    border-radius:8px;
+    background:#fffdf8;
+}
+
+button{
+    padding:8px 14px;
+    border:2px solid #6a4b2f;
+    border-radius:8px;
+    background:#a33d2d;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#872f23;
+}
+
+button.secondary{
+    background:#587a3d;
+}
+
+button.secondary:hover{
+    background:#46622f;
+}
+
+button.neutral{
+    background:#8a7a66;
+}
+
+button.neutral:hover{
+    background:#736553;
+}
+
+#log{
+    height:500px;
+    overflow:auto;
+    white-space:pre-wrap;
+    background:rgba(255,250,241,0.95);
+    border:3px solid #7a5c3e;
+    border-radius:12px;
+    padding:12px;
+    font-family:monospace;
+}
+
+.home-btn{
+    display:inline-block;
+    margin-bottom:20px;
+    padding:6px 12px;
+    text-decoration:none;
+    border:2px solid #6a4b2f;
+    border-radius:8px;
+    background:#8a7a66;
+    color:white;
+}

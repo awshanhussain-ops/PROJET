@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Carcassonne Viewer</title>
+  <link rel="stylesheet" href="../style/viewer.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <a href="/" class="home-btn">← Accueil</a>
+    <h1>Page Viewer</h1>
+
+    <div class="top-row">
+      <input id="url" value="ws://localhost:3000" size="30">
+      <button id="connect">Connect</button>
+      <button id="disconnect" class="neutral">Disconnect</button>
+      <button id="clear" class="secondary">Clear</button>
+    </div>
+  </div>
+
+  <div class="board-panel">
+    <div class="section-title">Plateau</div>
+    <canvas id="board" width="800" height="600"></canvas>
+  </div>
+
+  <div class="side-panel">
+    <div class="score-panel">
+      <div class="section-title">Scores</div>
+      <div id="scores"></div>
+    </div>
+
+    <div class="log-panel">
+      <div class="section-title">Flux des messages</div>
+      <pre id="log"></pre>
+    </div>
+  </div>
+
+  <div class="controls-panel">
+    <div class="section-title">Console de test</div>
+    <div class="send-row">
+      <input id="msg" placeholder="message à envoyer" size="40">
+      <button id="send">Send</button>
+    </div>
+  </div>
+
+</div>
+
+<script type="module" src="../scripts/app.js"></script>
+</body>
+</html>
